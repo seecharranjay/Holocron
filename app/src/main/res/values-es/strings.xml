@@ -1,0 +1,86 @@
+<resources>
+    <string name="app_name">Holocron</string>
+    <string name="holocron">HOLOCRON</string>
+
+    <!-- Login and Sign Up -->
+    <string name="email">Correo electrónico</string>
+    <string name="password">Contraseña</string>
+    <string name="confirm_password">Confirmar contraseña</string>
+    <string name="login">Iniciar sesión</string>
+    <string name="sign_up">Registrarse</string>
+    <string name="remember_credentials">Recordar credenciales</string>
+    <string name="no_account">¿No tienes una cuenta? Regístrate</string>
+    <string name="have_account">¿Ya tienes una cuenta? Inicia sesión</string>
+    <string name="fill_all_fields">Completa todos los campos.</string>
+    <string name="password_mismatch">Las contraseñas no coinciden.</string>
+    <string name="password_length">La contraseña debe tener al menos 6 caracteres.</string>
+    <string name="login_failed">Error al iniciar sesión.</string>
+    <string name="signup_failed">Error al registrarse.</string>
+    <string name="remember_failed">No se pudieron guardar las credenciales.</string>
+    <string name="log_out">Cerrar sesión</string>
+
+    <!-- Explore Screen -->
+    <string name="explore_galaxy">Explora la galaxia</string>
+    <string name="search_characters">Buscar personajes</string>
+    <string name="search">Buscar</string>
+    <string name="no_characters">No se encontraron personajes.</string>
+    <string name="previous">Anterior</string>
+    <string name="next">Siguiente</string>
+    <string name="page_number">Página %1$d</string>
+    <string name="retry">Reintentar</string>
+    <string name="load_error">No se pudieron cargar los personajes.</string>
+
+    <!-- Character Details -->
+    <string name="back">← Volver</string>
+    <string name="birth_year">Año de nacimiento</string>
+    <string name="gender">Género</string>
+    <string name="height">Altura</string>
+    <string name="mass">Peso</string>
+    <string name="hair_color">Color de cabello</string>
+    <string name="skin_color">Color de piel</string>
+    <string name="eye_color">Color de ojos</string>
+    <string name="home_planet">Planeta natal</string>
+    <string name="birth_year_value">Año de nacimiento: %1$s</string>
+    <string name="gender_value">Género: %1$s</string>
+    <string name="height_value">%1$s cm</string>
+    <string name="mass_value">%1$s kg</string>
+    <string name="loading">Cargando...</string>
+    <string name="unavailable">No disponible</string>
+    <string name="please_wait">Espera un momento...</string>
+
+    <!-- Favorites -->
+    <string name="my_favorites">Mis favoritos</string>
+    <string name="add_favorite">Añadir a favoritos</string>
+    <string name="remove_favorite">Eliminar de favoritos</string>
+    <string name="added_favorite">¡Añadido a favoritos!</string>
+    <string name="removed_favorite">¡Eliminado de favoritos!</string>
+    <string name="saved_characters">Tus personajes guardados de Star Wars</string>
+    <string name="saved_count">%1$d personajes guardados</string>
+    <string name="no_favorites">¡Todavía no tienes favoritos!</string>
+    <string name="save_your_favorites">Explora personajes y guarda tus favoritos.</string>
+    <string name="explore_characters">Explorar personajes</string>
+    <string name="login_required">Debes iniciar sesión.</string>
+    <string name="save_failed">No se pudo guardar el favorito.</string>
+    <string name="remove_failed">No se pudo eliminar el favorito.</string>
+    <string name="check_favorites_failed">No se pudieron comprobar los favoritos.</string>
+
+    <!-- Random Character -->
+    <string name="random">Aleatorio</string>
+    <string name="random_character">Personaje aleatorio</string>
+    <string name="force_decide">Deja que la Fuerza decida tu próximo descubrimiento.</string>
+    <string name="searching_galaxy">Buscando en la galaxia...</string>
+    <string name="force_chosen">La Fuerza ha elegido...</string>
+    <string name="tap_character">Toca el personaje para saber más.</string>
+    <string name="shake_device">Agita tu dispositivo</string>
+    <string name="discover_description">Descubre un personaje aleatorio del universo de Star Wars.</string>
+    <string name="discover_random">Descubrir personaje aleatorio</string>
+    <string name="shake_again">Agita de nuevo para descubrir otro personaje.</string>
+    <string name="sensor_unavailable">Acelerómetro no disponible. Usa el botón de abajo.</string>
+    <string name="random_error">No se pudo cargar un personaje.</string>
+
+    <string name="join_galaxy">ÚNETE A LA GALAXIA</string>
+    <string name="create_holocron_account">Crea tu cuenta de Holocron</string>
+    <string name="create_account">Crear cuenta</string>
+
+    <string name="load_favorites_failed">No se pudieron cargar los favoritos.</string>
+</resources>

@@ -1,0 +1,86 @@
+<resources>
+    <string name="app_name">Holocron</string>
+    <string name="holocron">HOLOCRON</string>
+
+    <!-- Login and Sign Up -->
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="login">Login</string>
+    <string name="sign_up">Sign Up</string>
+    <string name="remember_credentials">Remember Credentials</string>
+    <string name="no_account">Don\'t have an account? Sign Up</string>
+    <string name="have_account">Already have an account? Login</string>
+    <string name="fill_all_fields">Please fill in all fields.</string>
+    <string name="password_mismatch">Passwords do not match.</string>
+    <string name="password_length">Password must be at least 6 characters.</string>
+    <string name="login_failed">Login failed.</string>
+    <string name="signup_failed">Sign up failed.</string>
+    <string name="remember_failed">Unable to remember credentials.</string>
+    <string name="log_out">Log Out</string>
+
+    <!-- Explore Screen -->
+    <string name="explore_galaxy">Explore the Galaxy</string>
+    <string name="search_characters">Search characters</string>
+    <string name="search">Search</string>
+    <string name="no_characters">No characters found.</string>
+    <string name="previous">Previous</string>
+    <string name="next">Next</string>
+    <string name="page_number">Page %1$d</string>
+    <string name="retry">Retry</string>
+    <string name="load_error">Unable to load characters.</string>
+
+    <!-- Character Details -->
+    <string name="back">← Back</string>
+    <string name="birth_year">Birth Year</string>
+    <string name="gender">Gender</string>
+    <string name="height">Height</string>
+    <string name="mass">Mass</string>
+    <string name="hair_color">Hair Color</string>
+    <string name="skin_color">Skin Color</string>
+    <string name="eye_color">Eye Color</string>
+    <string name="home_planet">Home Planet</string>
+    <string name="birth_year_value">Birth year: %1$s</string>
+    <string name="gender_value">Gender: %1$s</string>
+    <string name="height_value">%1$s cm</string>
+    <string name="mass_value">%1$s kg</string>
+    <string name="loading">Loading...</string>
+    <string name="unavailable">Unavailable</string>
+    <string name="please_wait">Please wait...</string>
+
+    <!-- Favorites -->
+    <string name="my_favorites">My Favorites</string>
+    <string name="add_favorite">Add to Favorites</string>
+    <string name="remove_favorite">Remove from Favorites</string>
+    <string name="added_favorite">Added to favorites!</string>
+    <string name="removed_favorite">Removed from favorites!</string>
+    <string name="saved_characters">Your saved Star Wars characters</string>
+    <string name="saved_count">%1$d saved characters</string>
+    <string name="no_favorites">No favorites yet!</string>
+    <string name="save_your_favorites">Explore characters and save your favorites.</string>
+    <string name="explore_characters">Explore Characters</string>
+    <string name="login_required">You must be logged in.</string>
+    <string name="save_failed">Unable to save favorite.</string>
+    <string name="remove_failed">Unable to remove favorite.</string>
+    <string name="check_favorites_failed">Unable to check favorites.</string>
+
+    <!-- Random Character -->
+    <string name="random">Random</string>
+    <string name="random_character">Random Character</string>
+    <string name="force_decide">Let the Force decide your next discovery.</string>
+    <string name="searching_galaxy">Searching the galaxy...</string>
+    <string name="force_chosen">The Force has chosen...</string>
+    <string name="tap_character">Tap the character to learn more.</string>
+    <string name="shake_device">Shake your device</string>
+    <string name="discover_description">Discover a random character from the Star Wars universe.</string>
+    <string name="discover_random">Discover Random Character</string>
+    <string name="shake_again">Shake again to discover another character.</string>
+    <string name="sensor_unavailable">Accelerometer unavailable. Use the button below.</string>
+    <string name="random_error">Unable to load a character.</string>
+
+    <string name="join_galaxy">JOIN THE GALAXY</string>
+    <string name="create_holocron_account">Create your Holocron account</string>
+    <string name="create_account">Create Account</string>
+
+    <string name="load_favorites_failed">Unable to load favorites.</string>
+</resources>
